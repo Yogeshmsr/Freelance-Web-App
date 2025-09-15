@@ -1,0 +1,10 @@
+flask
+mysql-connector
+opencv-python
+imagehash 
+pywin32
+pypiwin32
+gevent
+eventlet
+flask-socketio==5.3.4
+python-socketio==5.7.2
